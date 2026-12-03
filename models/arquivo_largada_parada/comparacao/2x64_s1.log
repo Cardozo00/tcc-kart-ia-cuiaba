@@ -1,0 +1,87 @@
+/Users/brunocardozo/Desktop/prototipo_tcc/.venv/lib/python3.9/site-packages/stable_baselines3/ppo/ppo.py:155: UserWarning: You have specified a mini-batch size of 256, but because the `RolloutBuffer` is of size `n_steps * n_envs = 2046`, after every 7 untruncated mini-batches, there will be a truncated mini-batch of size 254
+We recommend using a `batch_size` that is a factor of `n_steps * n_envs`.
+Info: (n_steps=682 and n_envs=3)
+  warnings.warn(
+[INFO] PPO 2x64 [64, 64] | pista Kartódromo de Cuiabá – Traçado do piloto (761.9 m) | kart kart_piloto | 4,000,000 passos | 3 env(s) | largada sempre do grid
+[   50,001 passos |    0.3 min] avaliacao: 0 voltas, melhor lancada        -,     142 m (saiu) | treino: 0 voltas
+[  100,002 passos |    0.6 min] avaliacao: 0 voltas, melhor lancada        -,     267 m (saiu) | treino: 0 voltas
+[  150,000 passos |    0.9 min] avaliacao: 0 voltas, melhor lancada        -,     630 m (saiu) | treino: 15 voltas, melhor 48.59 s
+[  200,001 passos |    1.3 min] avaliacao: 0 voltas, melhor lancada        -,     257 m (saiu) | treino: 36 voltas, melhor 46.99 s
+[  250,002 passos |    1.8 min] avaliacao: 0 voltas, melhor lancada        -,     255 m (saiu) | treino: 44 voltas, melhor 41.91 s
+[  300,000 passos |    2.2 min] avaliacao: 0 voltas, melhor lancada        -,     256 m (saiu) | treino: 85 voltas, melhor 40.78 s
+[  350,001 passos |    2.6 min] avaliacao: 0 voltas, melhor lancada        -,     262 m (saiu) | treino: 126 voltas, melhor 40.78 s
+[  400,002 passos |    3.0 min] avaliacao: 2 voltas, melhor lancada  59.27 s,    1860 m | treino: 158 voltas, melhor 40.78 s  <- melhor, salvo
+[  450,000 passos |    3.4 min] avaliacao: 0 voltas, melhor lancada        -,     278 m (saiu) | treino: 201 voltas, melhor 40.78 s
+[  500,001 passos |    3.8 min] avaliacao: 3 voltas, melhor lancada  39.40 s,    2801 m | treino: 240 voltas, melhor 40.78 s  <- melhor, salvo
+[  550,002 passos |    4.1 min] avaliacao: 0 voltas, melhor lancada        -,     632 m (saiu) | treino: 288 voltas, melhor 40.78 s
+[  600,000 passos |    4.5 min] avaliacao: 3 voltas, melhor lancada  40.05 s,    2760 m | treino: 335 voltas, melhor 39.71 s
+[  650,001 passos |    4.9 min] avaliacao: 0 voltas, melhor lancada        -,     630 m (saiu) | treino: 384 voltas, melhor 39.71 s
+[  700,002 passos |    5.3 min] avaliacao: 3 voltas, melhor lancada  37.89 s,    2918 m | treino: 435 voltas, melhor 39.71 s  <- melhor, salvo
+[  750,000 passos |    5.7 min] avaliacao: 3 voltas, melhor lancada  37.59 s,    2937 m | treino: 490 voltas, melhor 39.71 s  <- melhor, salvo
+[  800,001 passos |    6.0 min] avaliacao: 0 voltas, melhor lancada        -,     261 m (saiu) | treino: 544 voltas, melhor 38.92 s
+[  850,002 passos |    6.4 min] avaliacao: 0 voltas, melhor lancada        -,     255 m (saiu) | treino: 595 voltas, melhor 38.71 s
+[  900,000 passos |    6.8 min] avaliacao: 3 voltas, melhor lancada  36.68 s,    3008 m | treino: 649 voltas, melhor 37.98 s  <- melhor, salvo
+[  950,001 passos |    7.2 min] avaliacao: 0 voltas, melhor lancada        -,     259 m (saiu) | treino: 703 voltas, melhor 37.98 s
+[1,000,002 passos |    7.6 min] avaliacao: 0 voltas, melhor lancada        -,     261 m (saiu) | treino: 757 voltas, melhor 37.98 s
+[1,050,000 passos |    8.0 min] avaliacao: 3 voltas, melhor lancada  39.54 s,    2815 m | treino: 816 voltas, melhor 37.98 s
+[1,100,001 passos |    8.4 min] avaliacao: 1 voltas, melhor lancada        -,     931 m (saiu) | treino: 869 voltas, melhor 37.98 s
+[1,150,002 passos |    8.8 min] avaliacao: 0 voltas, melhor lancada        -,     260 m (saiu) | treino: 928 voltas, melhor 37.98 s
+[1,200,000 passos |    9.2 min] avaliacao: 1 voltas, melhor lancada        -,     939 m (saiu) | treino: 983 voltas, melhor 37.98 s
+[1,250,001 passos |    9.6 min] avaliacao: 3 voltas, melhor lancada  42.06 s,    2650 m | treino: 1040 voltas, melhor 37.98 s
+[1,300,002 passos |   10.1 min] avaliacao: 3 voltas, melhor lancada  39.53 s,    2813 m | treino: 1095 voltas, melhor 37.98 s
+[1,350,000 passos |   10.5 min] avaliacao: 3 voltas, melhor lancada  39.50 s,    2817 m | treino: 1148 voltas, melhor 37.98 s
+[1,400,001 passos |   10.9 min] avaliacao: 3 voltas, melhor lancada  40.97 s,    2719 m | treino: 1202 voltas, melhor 37.98 s
+[1,450,002 passos |   11.3 min] avaliacao: 3 voltas, melhor lancada  43.90 s,    2554 m | treino: 1253 voltas, melhor 37.98 s
+[1,500,000 passos |   11.8 min] avaliacao: 3 voltas, melhor lancada  42.20 s,    2643 m | treino: 1301 voltas, melhor 37.98 s
+[1,550,001 passos |   12.2 min] avaliacao: 3 voltas, melhor lancada  43.15 s,    2592 m | treino: 1349 voltas, melhor 37.98 s
+[1,600,002 passos |   12.6 min] avaliacao: 3 voltas, melhor lancada  42.80 s,    2609 m | treino: 1400 voltas, melhor 37.98 s
+[1,650,000 passos |   13.1 min] avaliacao: 3 voltas, melhor lancada  42.18 s,    2644 m | treino: 1448 voltas, melhor 37.98 s
+[1,700,001 passos |   13.5 min] avaliacao: 3 voltas, melhor lancada  40.66 s,    2736 m | treino: 1494 voltas, melhor 37.98 s
+[1,750,002 passos |   13.9 min] avaliacao: 3 voltas, melhor lancada  41.02 s,    2706 m | treino: 1549 voltas, melhor 37.98 s
+[1,800,000 passos |   14.3 min] avaliacao: 3 voltas, melhor lancada  40.15 s,    2771 m | treino: 1600 voltas, melhor 37.98 s
+[1,850,001 passos |   14.7 min] avaliacao: 3 voltas, melhor lancada  40.91 s,    2716 m | treino: 1649 voltas, melhor 37.98 s
+[1,900,002 passos |   15.1 min] avaliacao: 3 voltas, melhor lancada  42.99 s,    2600 m | treino: 1702 voltas, melhor 37.98 s
+[1,950,000 passos |   15.5 min] avaliacao: 3 voltas, melhor lancada  42.45 s,    2606 m | treino: 1743 voltas, melhor 37.98 s
+[2,000,001 passos |   15.9 min] avaliacao: 3 voltas, melhor lancada  41.22 s,    2674 m | treino: 1789 voltas, melhor 37.98 s
+[2,050,002 passos |   16.4 min] avaliacao: 3 voltas, melhor lancada  40.50 s,    2741 m | treino: 1845 voltas, melhor 37.98 s
+[2,100,000 passos |   16.8 min] avaliacao: 3 voltas, melhor lancada  40.70 s,    2726 m | treino: 1902 voltas, melhor 37.98 s
+[2,150,001 passos |   17.2 min] avaliacao: 3 voltas, melhor lancada  39.86 s,    2791 m | treino: 1958 voltas, melhor 37.98 s
+[2,200,002 passos |   17.6 min] avaliacao: 3 voltas, melhor lancada  39.68 s,    2803 m | treino: 2014 voltas, melhor 37.98 s
+[2,250,000 passos |   17.9 min] avaliacao: 3 voltas, melhor lancada  39.69 s,    2808 m | treino: 2069 voltas, melhor 37.98 s
+[2,300,001 passos |   18.3 min] avaliacao: 3 voltas, melhor lancada  39.64 s,    2813 m | treino: 2125 voltas, melhor 37.98 s
+[2,350,002 passos |   18.7 min] avaliacao: 3 voltas, melhor lancada  39.00 s,    2853 m | treino: 2181 voltas, melhor 37.98 s
+[2,400,000 passos |   19.1 min] avaliacao: 3 voltas, melhor lancada  38.64 s,    2873 m | treino: 2235 voltas, melhor 37.98 s
+[2,450,001 passos |   19.5 min] avaliacao: 3 voltas, melhor lancada  37.93 s,    2912 m | treino: 2285 voltas, melhor 37.98 s
+[2,500,002 passos |   19.8 min] avaliacao: 3 voltas, melhor lancada  38.95 s,    2855 m | treino: 2342 voltas, melhor 37.98 s
+[2,550,000 passos |   20.2 min] avaliacao: 3 voltas, melhor lancada  37.95 s,    2915 m | treino: 2390 voltas, melhor 37.98 s
+[2,600,001 passos |   20.6 min] avaliacao: 3 voltas, melhor lancada  38.14 s,    2905 m | treino: 2449 voltas, melhor 37.98 s
+[2,650,002 passos |   20.9 min] avaliacao: 3 voltas, melhor lancada  37.55 s,    2939 m | treino: 2509 voltas, melhor 37.74 s
+[2,700,000 passos |   21.3 min] avaliacao: 3 voltas, melhor lancada  37.05 s,    2982 m | treino: 2567 voltas, melhor 37.35 s
+[2,750,001 passos |   21.6 min] avaliacao: 3 voltas, melhor lancada  38.24 s,    2898 m | treino: 2624 voltas, melhor 37.15 s
+[2,800,002 passos |   22.0 min] avaliacao: 3 voltas, melhor lancada  37.27 s,    2968 m | treino: 2682 voltas, melhor 37.15 s
+[2,850,000 passos |   22.3 min] avaliacao: 3 voltas, melhor lancada  37.39 s,    2956 m | treino: 2740 voltas, melhor 37.15 s
+[2,900,001 passos |   22.7 min] avaliacao: 3 voltas, melhor lancada  36.87 s,    3003 m | treino: 2796 voltas, melhor 37.15 s
+[2,950,002 passos |   23.1 min] avaliacao: 3 voltas, melhor lancada  37.30 s,    2967 m | treino: 2854 voltas, melhor 36.90 s
+[3,000,000 passos |   23.5 min] avaliacao: 3 voltas, melhor lancada  37.90 s,    2924 m | treino: 2910 voltas, melhor 36.90 s
+[3,050,001 passos |   23.9 min] avaliacao: 3 voltas, melhor lancada  37.30 s,    2968 m | treino: 2969 voltas, melhor 36.90 s
+[3,100,002 passos |   24.2 min] avaliacao: 3 voltas, melhor lancada  36.84 s,    3009 m | treino: 3027 voltas, melhor 36.90 s
+[3,150,000 passos |   24.6 min] avaliacao: 3 voltas, melhor lancada  36.84 s,    3011 m | treino: 3073 voltas, melhor 36.69 s
+[3,200,001 passos |   25.0 min] avaliacao: 4 voltas, melhor lancada  36.05 s,    3082 m | treino: 3131 voltas, melhor 36.32 s  <- melhor, salvo
+[3,250,002 passos |   25.4 min] avaliacao: 0 voltas, melhor lancada        -,     258 m (saiu) | treino: 3194 voltas, melhor 36.10 s
+[3,300,000 passos |   25.7 min] avaliacao: 4 voltas, melhor lancada  36.25 s,    3062 m | treino: 3260 voltas, melhor 36.02 s
+[3,350,001 passos |   26.1 min] avaliacao: 0 voltas, melhor lancada        -,     639 m (saiu) | treino: 3322 voltas, melhor 35.98 s
+[3,400,002 passos |   26.5 min] avaliacao: 3 voltas, melhor lancada  37.00 s,    2997 m | treino: 3380 voltas, melhor 35.98 s
+[3,450,000 passos |   26.9 min] avaliacao: 3 voltas, melhor lancada  36.62 s,    3029 m | treino: 3440 voltas, melhor 35.98 s
+[3,500,001 passos |   27.2 min] avaliacao: 3 voltas, melhor lancada  36.86 s,    3008 m | treino: 3494 voltas, melhor 35.98 s
+[3,550,002 passos |   27.6 min] avaliacao: 4 voltas, melhor lancada  36.08 s,    3079 m | treino: 3554 voltas, melhor 35.98 s
+[3,600,000 passos |   28.0 min] avaliacao: 4 voltas, melhor lancada  35.87 s,    3097 m | treino: 3613 voltas, melhor 35.82 s  <- melhor, salvo
+[3,650,001 passos |   28.4 min] avaliacao: 4 voltas, melhor lancada  35.49 s,    3135 m | treino: 3666 voltas, melhor 35.58 s  <- melhor, salvo
+[3,700,002 passos |   28.7 min] avaliacao: 4 voltas, melhor lancada  36.15 s,    3072 m | treino: 3731 voltas, melhor 35.58 s
+[3,750,000 passos |   29.1 min] avaliacao: 3 voltas, melhor lancada  36.60 s,    3033 m | treino: 3792 voltas, melhor 35.58 s
+[3,800,001 passos |   29.5 min] avaliacao: 3 voltas, melhor lancada  37.28 s,    2974 m | treino: 3857 voltas, melhor 35.58 s
+[3,850,002 passos |   29.9 min] avaliacao: 3 voltas, melhor lancada  36.65 s,    3030 m | treino: 3916 voltas, melhor 35.58 s
+[3,900,000 passos |   30.2 min] avaliacao: 0 voltas, melhor lancada        -,      24 m (saiu) | treino: 3947 voltas, melhor 35.58 s
+[3,950,001 passos |   30.6 min] avaliacao: 0 voltas, melhor lancada        -,      26 m (saiu) | treino: 3947 voltas, melhor 35.58 s
+[4,000,002 passos |   31.0 min] avaliacao: 0 voltas, melhor lancada        -,     635 m (saiu) | treino: 3952 voltas, melhor 35.58 s
+[OK] Melhor volta lancada da IA: 35.49 s -> /Users/brunocardozo/Desktop/prototipo_tcc/models/comparacao/2x64_s1.zip
+[OK] Curva de aprendizado: /Users/brunocardozo/Desktop/prototipo_tcc/exports/curva_aprendizado_2x64_s1.csv / .png

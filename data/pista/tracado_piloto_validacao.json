@@ -1,0 +1,77 @@
+{
+ "comprimento_m": 761.94,
+ "sentido": "anti-horario",
+ "curvas": 8,
+ "largura_m": {
+  "min": 7.74,
+  "mediana": 8.67,
+  "max": 12.65
+ },
+ "bordas_medidas_no_asfalto_pct": 80.2,
+ "trecho_construido_diferente_do_projeto": [
+  {
+   "s_inicio_m": 200.0,
+   "s_fim_m": 202.0,
+   "comprimento_m": 3.0
+  },
+  {
+   "s_inicio_m": 251.0,
+   "s_fim_m": 262.0,
+   "comprimento_m": 12.0
+  },
+  {
+   "s_inicio_m": 288.0,
+   "s_fim_m": 363.0,
+   "comprimento_m": 76.0
+  },
+  {
+   "s_inicio_m": 517.0,
+   "s_fim_m": 523.0,
+   "comprimento_m": 7.0
+  },
+  {
+   "s_inicio_m": 544.0,
+   "s_fim_m": 552.0,
+   "comprimento_m": 9.0
+  },
+  {
+   "s_inicio_m": 581.0,
+   "s_fim_m": 587.0,
+   "comprimento_m": 7.0
+  }
+ ],
+ "eixo_projeto": {
+  "pct_da_linha_a_menos_de_3m": 75.7,
+  "desvio_mediano_cm": 50.9,
+  "desvio_p95_cm": 243.8
+ },
+ "gps_voltas_validas": 49,
+ "registro_gps_m": {
+  "0514": [
+   -0.999,
+   5.406
+  ],
+  "0515": [
+   -0.957,
+   2.516
+  ],
+  "0516": [
+   0.964,
+   1.423
+  ],
+  "0517": [
+   -0.651,
+   -0.797
+  ]
+ },
+ "gps_pontos_dentro_da_pista_pct": 100.0,
+ "gps_maior_excursao_alem_da_borda_m": 0.3,
+ "linha_largada_xy": [
+  -8.18,
+  25.94
+ ],
+ "cota_m": {
+  "min": 208.85,
+  "max": 211.74
+ }
+}

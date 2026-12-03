@@ -1,0 +1,311 @@
+{
+ "sessoes_validacao": [
+  "0517"
+ ],
+ "sessoes_calibracao": [
+  "0514",
+  "0515",
+  "0516"
+ ],
+ "voltas_validacao": 18,
+ "modelos": {
+  "novo": {
+   "tempo_volta_erro_pct": {
+    "media_todas": -3.47,
+    "media_5_melhores": -3.12,
+    "melhor_volta": -3.05
+   },
+   "melhor_volta": {
+    "medido_s": 34.598,
+    "previsto_s": 33.542,
+    "setores_medidos_s": [
+     10.071,
+     12.207,
+     12.282
+    ],
+    "setores_previstos_s": [
+     9.889,
+     11.716,
+     11.92
+    ]
+   },
+   "setores_erro_pct_5_melhores": [
+    -1.36,
+    -4.08,
+    -3.34
+   ],
+   "vmin_curvas_erro_kmh_5_melhores": [
+    -3.5,
+    3.3,
+    -0.7,
+    -0.3,
+    3.0,
+    3.3,
+    -2.0,
+    2.2
+   ],
+   "vmin_curvas_erro_medio_kmh": 0.7,
+   "vmax_reta_erro_kmh": 4.1,
+   "aceleracao": {
+    "erro_medio_m_s2": -0.151,
+    "erro_abs_medio_m_s2": 0.185,
+    "faixas": [
+     [
+      59.0,
+      2.82,
+      2.9
+     ],
+     [
+      63.0,
+      2.74,
+      2.8
+     ],
+     [
+      67.0,
+      2.57,
+      2.67
+     ],
+     [
+      70.0,
+      2.64,
+      2.54
+     ],
+     [
+      74.0,
+      2.66,
+      2.37
+     ],
+     [
+      77.0,
+      2.48,
+      2.2
+     ],
+     [
+      81.0,
+      2.27,
+      2.04
+     ],
+     [
+      85.0,
+      2.03,
+      1.87
+     ],
+     [
+      88.0,
+      1.89,
+      1.69
+     ],
+     [
+      92.0,
+      1.79,
+      1.5
+     ],
+     [
+      95.0,
+      1.53,
+      1.29
+     ],
+     [
+      99.0,
+      1.31,
+      1.08
+     ],
+     [
+      103.0,
+      1.06,
+      0.86
+     ],
+     [
+      106.0,
+      0.86,
+      0.71
+     ]
+    ]
+   },
+   "frenagem_25pct_mais_fortes_m_s2": {
+    "medida": 5.87,
+    "modelo": 5.78,
+    "erro_pct": -1.4,
+    "eventos": 21
+   },
+   "frenagem_razao_modelo_medido": {
+    "mediana_todas": 1.26,
+    "media_25pct_mais_fortes": 0.99
+   }
+  },
+  "anterior": {
+   "tempo_volta_erro_pct": {
+    "media_todas": -5.78,
+    "media_5_melhores": -5.41,
+    "melhor_volta": -5.33
+   },
+   "melhor_volta": {
+    "medido_s": 34.598,
+    "previsto_s": 32.755,
+    "setores_medidos_s": [
+     10.071,
+     12.207,
+     12.282
+    ],
+    "setores_previstos_s": [
+     9.65,
+     11.403,
+     11.685
+    ]
+   },
+   "setores_erro_pct_5_melhores": [
+    -3.79,
+    -6.61,
+    -5.28
+   ],
+   "vmin_curvas_erro_kmh_5_melhores": [
+    -0.5,
+    9.4,
+    1.7,
+    2.7,
+    5.5,
+    6.3,
+    0.9,
+    4.3
+   ],
+   "vmin_curvas_erro_medio_kmh": 3.8,
+   "vmax_reta_erro_kmh": 1.9,
+   "aceleracao": {
+    "erro_medio_m_s2": -0.27,
+    "erro_abs_medio_m_s2": 0.27,
+    "faixas": [
+     [
+      59.0,
+      2.82,
+      2.53
+     ],
+     [
+      63.0,
+      2.74,
+      2.46
+     ],
+     [
+      67.0,
+      2.57,
+      2.36
+     ],
+     [
+      70.0,
+      2.64,
+      2.27
+     ],
+     [
+      74.0,
+      2.66,
+      2.16
+     ],
+     [
+      77.0,
+      2.48,
+      2.04
+     ],
+     [
+      81.0,
+      2.27,
+      1.93
+     ],
+     [
+      85.0,
+      2.03,
+      1.81
+     ],
+     [
+      88.0,
+      1.89,
+      1.68
+     ],
+     [
+      92.0,
+      1.79,
+      1.55
+     ],
+     [
+      95.0,
+      1.53,
+      1.41
+     ],
+     [
+      99.0,
+      1.31,
+      1.26
+     ],
+     [
+      103.0,
+      1.06,
+      0.97
+     ],
+     [
+      106.0,
+      0.86,
+      0.44
+     ]
+    ]
+   },
+   "frenagem_25pct_mais_fortes_m_s2": {
+    "medida": 5.87,
+    "modelo": 7.67,
+    "erro_pct": 30.7,
+    "eventos": 21
+   },
+   "frenagem_razao_modelo_medido": {
+    "mediana_todas": 1.803,
+    "media_25pct_mais_fortes": 1.313
+   }
+  }
+ },
+ "validacao_cruzada": [
+  {
+   "sessao_fora": "0515",
+   "voltas": 17,
+   "calibrada_com": [
+    "0514",
+    "0516",
+    "0517"
+   ],
+   "mu_esq_g": 1.864,
+   "mu_dir_g": 1.555,
+   "freio_m_s2": 4.953,
+   "tempo_volta_erro_pct_5_melhores": -7.15,
+   "vmin_curvas_erro_medio_kmh": 3.9,
+   "aceleracao_erro_m_s2": 0.155,
+   "frenagem_erro_pct": 6.1
+  },
+  {
+   "sessao_fora": "0516",
+   "voltas": 11,
+   "calibrada_com": [
+    "0514",
+    "0515",
+    "0517"
+   ],
+   "mu_esq_g": 1.844,
+   "mu_dir_g": 1.55,
+   "freio_m_s2": 4.871,
+   "tempo_volta_erro_pct_5_melhores": -5.84,
+   "vmin_curvas_erro_medio_kmh": 2.5,
+   "aceleracao_erro_m_s2": -0.0,
+   "frenagem_erro_pct": -2.1
+  },
+  {
+   "sessao_fora": "0517",
+   "voltas": 18,
+   "calibrada_com": [
+    "0514",
+    "0515",
+    "0516"
+   ],
+   "mu_esq_g": 1.796,
+   "mu_dir_g": 1.503,
+   "freio_m_s2": 4.823,
+   "tempo_volta_erro_pct_5_melhores": -3.12,
+   "vmin_curvas_erro_medio_kmh": 0.7,
+   "aceleracao_erro_m_s2": -0.151,
+   "frenagem_erro_pct": -1.4
+  }
+ ]
+}

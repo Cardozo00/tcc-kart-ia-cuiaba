@@ -1,0 +1,33 @@
+{
+ "modelo": "ppo_cuiaba_piloto_kart_piloto_3x64_fisica_validada_s0.zip",
+ "voltas_avaliacao": [
+  38.582,
+  35.498,
+  35.498,
+  35.502
+ ],
+ "melhor_volta_ia_s": 35.498,
+ "melhor_volta_piloto_s": 34.598,
+ "diferenca_s": 0.9,
+ "diferenca_pct": 2.6,
+ "setores_m": [
+  0.0,
+  254.0,
+  508.0,
+  761.9
+ ],
+ "setores_ia_s": [
+  11.186,
+  12.052,
+  12.26
+ ],
+ "setores_piloto_s": [
+  10.102,
+  12.207,
+  12.282
+ ],
+ "vmax_ia_kmh": 89.6,
+ "vmin_ia_kmh": 63.5,
+ "vmax_piloto_kmh": 105.5,
+ "vmin_piloto_kmh": 52.5
+}

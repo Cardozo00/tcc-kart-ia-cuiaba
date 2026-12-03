@@ -1,0 +1,34 @@
+{
+ "modelo": "ppo_cuiaba_piloto_kart_piloto_3x64_largada_lancada_s2.zip",
+ "voltas_avaliacao": [
+  34.911,
+  35.197,
+  35.2,
+  35.2,
+  35.2
+ ],
+ "melhor_volta_ia_s": 34.911,
+ "melhor_volta_piloto_s": 34.598,
+ "diferenca_s": 0.313,
+ "diferenca_pct": 0.9,
+ "setores_m": [
+  0.0,
+  254.0,
+  508.0,
+  761.9
+ ],
+ "setores_ia_s": [
+  10.462,
+  12.332,
+  12.117
+ ],
+ "setores_piloto_s": [
+  10.102,
+  12.207,
+  12.282
+ ],
+ "vmax_ia_kmh": 98.1,
+ "vmin_ia_kmh": 59.6,
+ "vmax_piloto_kmh": 105.5,
+ "vmin_piloto_kmh": 52.5
+}

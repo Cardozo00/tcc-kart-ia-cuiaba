@@ -1,0 +1,37 @@
+{
+ "descricao": "Translacao aplicada ao GPS de cada sessao para casar com o asfalto do Projeto Executivo (erro absoluto do GPS sem correcao diferencial).",
+ "sessoes": {
+  "VITOR_BRAVAR_PQNMT_Generic testing_a_0514.xrk": {
+   "sessao": "0514",
+   "dx_m": -0.999,
+   "dy_m": 5.406,
+   "voltas": 3,
+   "gps_no_asfalto_antes_pct": 73.91,
+   "gps_no_asfalto_depois_pct": 93.48
+  },
+  "VITOR_BRAVAR_PQNMT_Generic testing_a_0515.xrk": {
+   "sessao": "0515",
+   "dx_m": -0.957,
+   "dy_m": 2.516,
+   "voltas": 17,
+   "gps_no_asfalto_antes_pct": 86.24,
+   "gps_no_asfalto_depois_pct": 93.33
+  },
+  "VITOR_BRAVAR_PQNMT_Generic testing_a_0516.xrk": {
+   "sessao": "0516",
+   "dx_m": 0.964,
+   "dy_m": 1.423,
+   "voltas": 11,
+   "gps_no_asfalto_antes_pct": 86.03,
+   "gps_no_asfalto_depois_pct": 93.69
+  },
+  "VITOR_BRAVAR_PQNMT_Generic testing_a_0517.xrk": {
+   "sessao": "0517",
+   "dx_m": -0.651,
+   "dy_m": -0.797,
+   "voltas": 18,
+   "gps_no_asfalto_antes_pct": 91.72,
+   "gps_no_asfalto_depois_pct": 93.41
+  }
+ }
+}

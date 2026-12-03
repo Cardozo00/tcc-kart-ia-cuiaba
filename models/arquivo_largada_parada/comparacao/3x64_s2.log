@@ -1,0 +1,87 @@
+/Users/brunocardozo/Desktop/prototipo_tcc/.venv/lib/python3.9/site-packages/stable_baselines3/ppo/ppo.py:155: UserWarning: You have specified a mini-batch size of 256, but because the `RolloutBuffer` is of size `n_steps * n_envs = 2046`, after every 7 untruncated mini-batches, there will be a truncated mini-batch of size 254
+We recommend using a `batch_size` that is a factor of `n_steps * n_envs`.
+Info: (n_steps=682 and n_envs=3)
+  warnings.warn(
+[INFO] PPO 3x64 [64, 64, 64] | pista Kartódromo de Cuiabá – Traçado do piloto (761.9 m) | kart kart_piloto | 4,000,000 passos | 3 env(s) | largada sempre do grid
+[   50,001 passos |    0.3 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  100,002 passos |    0.7 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  150,000 passos |    1.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  200,001 passos |    1.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  250,002 passos |    1.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  300,000 passos |    2.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  350,001 passos |    2.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  400,002 passos |    3.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  450,000 passos |    3.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  500,001 passos |    4.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  550,002 passos |    4.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  600,000 passos |    4.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  650,001 passos |    5.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  700,002 passos |    5.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  750,000 passos |    6.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  800,001 passos |    6.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  850,002 passos |    6.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  900,000 passos |    7.3 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[  950,001 passos |    7.7 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,000,002 passos |    8.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,050,000 passos |    8.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,100,001 passos |    9.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,150,002 passos |    9.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,200,000 passos |    9.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,250,001 passos |   10.3 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,300,002 passos |   10.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,350,000 passos |   11.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,400,001 passos |   11.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,450,002 passos |   12.1 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,500,000 passos |   12.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,550,001 passos |   13.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,600,002 passos |   13.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,650,000 passos |   13.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,700,001 passos |   14.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,750,002 passos |   14.7 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,800,000 passos |   15.1 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,850,001 passos |   15.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,900,002 passos |   16.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[1,950,000 passos |   16.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,000,001 passos |   16.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,050,002 passos |   17.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,100,000 passos |   17.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,150,001 passos |   18.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,200,002 passos |   18.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,250,000 passos |   18.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,300,001 passos |   19.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,350,002 passos |   19.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,400,000 passos |   20.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,450,001 passos |   20.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,500,002 passos |   20.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,550,000 passos |   21.1 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,600,001 passos |   21.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,650,002 passos |   21.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,700,000 passos |   22.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,750,001 passos |   22.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,800,002 passos |   22.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,850,000 passos |   23.3 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,900,001 passos |   23.7 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[2,950,002 passos |   24.1 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,000,000 passos |   24.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,050,001 passos |   24.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,100,002 passos |   25.3 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,150,000 passos |   25.7 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,200,001 passos |   26.1 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,250,002 passos |   26.5 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,300,000 passos |   26.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,350,001 passos |   27.3 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,400,002 passos |   27.7 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,450,000 passos |   28.1 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,500,001 passos |   28.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,550,002 passos |   28.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,600,000 passos |   29.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,650,001 passos |   29.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,700,002 passos |   30.0 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,750,000 passos |   30.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,800,001 passos |   30.8 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,850,002 passos |   31.2 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,900,000 passos |   31.4 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[3,950,001 passos |   31.6 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[4,000,002 passos |   31.9 min] avaliacao: 0 voltas, melhor lancada        -,       0 m (parou) | treino: 0 voltas
+[AVISO] Nenhuma volta completa na avaliacao; salvei o ultimo modelo: /Users/brunocardozo/Desktop/prototipo_tcc/models/comparacao/3x64_s2.zip
+[OK] Curva de aprendizado: /Users/brunocardozo/Desktop/prototipo_tcc/exports/curva_aprendizado_3x64_s2.csv / .png

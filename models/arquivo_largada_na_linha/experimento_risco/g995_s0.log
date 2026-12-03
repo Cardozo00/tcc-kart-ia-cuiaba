@@ -1,0 +1,11 @@
+/Users/brunocardozo/Desktop/prototipo_tcc/.venv/lib/python3.9/site-packages/stable_baselines3/ppo/ppo.py:155: UserWarning: You have specified a mini-batch size of 256, but because the `RolloutBuffer` is of size `n_steps * n_envs = 2046`, after every 7 untruncated mini-batches, there will be a truncated mini-batch of size 254
+We recommend using a `batch_size` that is a factor of `n_steps * n_envs`.
+Info: (n_steps=682 and n_envs=3)
+  warnings.warn(
+[INFO] PPO 3x64 [64, 64, 64] | pista Kartódromo de Cuiabá – Traçado do piloto (761.9 m) | 4,000,000 passos | 3 env(s) | largada lancada
+[   50,001 passos |    0.4 min] avaliacao: 0 voltas, melhor lancada        -,     230 m (saiu) | treino: 0 voltas
+[  100,002 passos |    0.7 min] avaliacao: 0 voltas, melhor lancada        -,     448 m (parou) | treino: 0 voltas
+[  150,000 passos |    8.4 min] avaliacao: 0 voltas, melhor lancada        -,     606 m (parou) | treino: 0 voltas
+[  200,001 passos |    9.1 min] avaliacao: 0 voltas, melhor lancada        -,     274 m (saiu) | treino: 11 voltas, melhor 52.41 s
+[  250,002 passos |    9.7 min] avaliacao: 0 voltas, melhor lancada        -,     273 m (saiu) | treino: 23 voltas, melhor 48.97 s
+[  300,000 passos |   10.3 min] avaliacao: 0 voltas, melhor lancada        -,     179 m (saiu) | treino: 60 voltas, melhor 43.74 s
